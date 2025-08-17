@@ -8,7 +8,7 @@ MySQL أو PostgreSQL
 
 Node.js + NPM
 # 1) استنساخ المشروع
-git clone https://github.com/your-org/laravel-vr.git
+git clone https://github.com/Solimansorks/Vr-site
 cd laravel-vr
 
 # 2) تثبيت المكتبات
