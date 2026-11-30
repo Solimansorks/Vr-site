@@ -9,7 +9,9 @@ MySQL أو PostgreSQL
 Node.js + NPM
 # 1) استنساخ المشروع
 git clone https://github.com/Solimansorks/Vr-site
-cd laravel-vr
+cd Vr-site
+unzip vr-site.zip
+cd vr-site
 
 # 2) تثبيت المكتبات
 composer install
